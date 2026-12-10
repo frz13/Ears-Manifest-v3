@@ -102,7 +102,7 @@ This build requires **Google Chrome 116 or later**.
 2. Open `chrome://extensions/` in Chrome.
 3. Enable **Developer mode**.
 4. Click **Load unpacked**.
-5. Select the folder containing `manifest.json`.
+5. Select the folder containing extension.
 
 To update an existing unpacked installation, select the updated folder or replace the files in the current folder and click **Reload** on the extensions page. Do not remove the extension if you want to keep its local data.
 
