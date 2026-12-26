@@ -6,6 +6,9 @@ Ears Audio Toolkit — расширение для Chrome, которое поз
 
 Эта сборка перенесена на **Manifest V3**. Фоновая работа расширения выполняется через Service Worker, а аудиодвижок — в отдельном Offscreen Document.
 
+<p align="center">
+  <img src="https://i.ibb.co/tpJC1RpZ/image.png" width="60%">
+
 ## Возможности
 
 - Эквализация аудио текущей вкладки в реальном времени.
