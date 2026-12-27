@@ -113,4 +113,5 @@ To update an existing unpacked installation, select the updated folder or replac
 
 This build uses `manifest_version: 3`. The Service Worker handles extension APIs, while audio processing and the Web Audio API run in a separate Offscreen Document. Tab audio is captured through `chrome.tabCapture`.
 
-**Created by: frz** [frz](https://github.com/frz13)
+**Created by: [frz](https://github.com/frz13)**
+
